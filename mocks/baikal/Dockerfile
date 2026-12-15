@@ -8,7 +8,7 @@
 # - Baïkal by version and the sha256 of its release zip. Dependabot cannot
 #   track GitHub release assets; .github/workflows/baikal-release.yml opens
 #   an issue when sabre-io/Baikal publishes a newer release.
-FROM docker.io/library/php:8.2.36-fpm-alpine3.25@sha256:7e2cb8e4ba3953ed366f4f39001ce23598690f34c563b23f86db30fb242279af
+FROM docker.io/library/php:8.6.0-fpm-alpine3.25@sha256:04449e23e7c3dd2efab51369fae9c52a219567808b4134e434479f8b22b147ae
 
 # Baïkal 0.13.0 bundles sabre/dav 4.7.1 and sabre/vobject 4.6.1.
 ARG BAIKAL_VERSION=0.13.0
